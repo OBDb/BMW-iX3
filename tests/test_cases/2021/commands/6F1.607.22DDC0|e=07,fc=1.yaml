@@ -1,6 +1,12 @@
 command_id: 6F1.607.22DDC0|e=07,fc=1
 test_cases:
 - expected_values:
+    IX3_HVBAT_CT_MAX: 12.79
+    IX3_HVBAT_CT_MIN: 12.26
+  response: |-
+    607F1100A62DDC004CA
+    607F12104FF04E801FF
+- expected_values:
     IX3_HVBAT_CT_MAX: 17.4
     IX3_HVBAT_CT_MIN: 16
   response: |-
@@ -30,9 +36,3 @@ test_cases:
   response: |-
     607F1100A62DDC0075D
     607F1210804079301FF
-- expected_values:
-    IX3_HVBAT_CT_MAX: 20.54
-    IX3_HVBAT_CT_MIN: 18.88
-  response: |-
-    607F1100A62DDC00760
-    607F1210806079501FF
