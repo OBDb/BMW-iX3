@@ -6,11 +6,6 @@ test_cases:
     660F1100B62D129FFFD
     660F121FFFD00000604
 - expected_values:
-    IX3_BC_RANGE: 155
-  response: |-
-    660F1100B62D129FFFD
-    660F121FFFD0000060E
-- expected_values:
     IX3_BC_RANGE: 183
   response: |-
     660F1100B62D129FFFD
@@ -25,6 +20,11 @@ test_cases:
   response: |-
     660F1100B62D129FFFD
     660F121FFFDFFFD0546
+- expected_values:
+    IX3_BC_RANGE: 187
+  response: |-
+    660F1100B62D129FFFD
+    660F121FFFDFFFD074E
 - expected_values:
     IX3_BC_RANGE: 200
   response: |-
