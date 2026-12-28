@@ -11,6 +11,11 @@ test_cases:
     607F1100962E5CE0994
     607F121096F09C3FFFF
 - expected_values:
+    IX3_HVBAT_SOC: 30.72
+  response: |-
+    607F1100962E5CE0C00
+    607F1210BAC0C40FFFF
+- expected_values:
     IX3_HVBAT_SOC: 32.04
   response: |-
     607F1100962E5CE0C84
@@ -35,11 +40,6 @@ test_cases:
   response: |-
     607F1100962E5CE12FF
     607F12112EB1319FFFF
-- expected_values:
-    IX3_HVBAT_SOC: 64
-  response: |-
-    607F1100962E5CE1900
-    607F12118E7192EFFFF
 - expected_values:
     IX3_HVBAT_SOC: 81.48
   response: |-
