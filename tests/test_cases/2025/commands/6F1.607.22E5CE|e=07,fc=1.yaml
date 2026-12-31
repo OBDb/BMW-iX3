@@ -1,30 +1,30 @@
 command_id: 6F1.607.22E5CE|e=07,fc=1
 test_cases:
 - expected_values:
-    IX3_HVBAT_SOC: 53.16
+    IX3_HVBAT_SOC: 49.45
   response: |-
-    607F1100962E5CE14C4
-    607F12114AF14DEFFFF
+    607F1100962E5CE1351
+    607F1211330136BFFFF
+- expected_values:
+    IX3_HVBAT_SOC: 51.23
+  response: |-
+    607F1100962E5CE1403
+    607F12113E2141FFFFF
+- expected_values:
+    IX3_HVBAT_SOC: 53.75
+  response: |-
+    607F1100962E5CE14FF
+    607F12114DB150CFFFF
 - expected_values:
     IX3_HVBAT_SOC: 55.87
   response: |-
     607F1100962E5CE15D3
     607F12115BD15F0FFFF
 - expected_values:
-    IX3_HVBAT_SOC: 57.25
-  response: |-
-    607F1100962E5CE165D
-    607F121163C166FFFFF
-- expected_values:
     IX3_HVBAT_SOC: 57.29
   response: |-
     607F1100962E5CE1661
     607F12116401673FFFF
-- expected_values:
-    IX3_HVBAT_SOC: 66.55
-  response: |-
-    607F1100962E5CE19FF
-    607F12119ED1A0BFFFF
 - expected_values:
     IX3_HVBAT_SOC: 71.68
   response: |-
@@ -56,7 +56,7 @@ test_cases:
     607F1100962E5CE2015
     607F1211FEF2045FFFF
 - expected_values:
-    IX3_HVBAT_SOC: 91.4
+    IX3_HVBAT_SOC: 89.66
   response: |-
-    607F1100962E5CE23B4
-    607F121237523FFFFFF
+    607F1100962E5CE2306
+    607F12122D0235FFFFF
