@@ -4,8 +4,8 @@ test_cases:
     IX3_VSS: 0
   response: 660F10562D1070000
 - expected_values:
-    IX3_VSS: 102.2
-  response: 660F10562D10703FE
+    IX3_VSS: 51.1
+  response: 660F10562D10701FF
 - expected_values:
     IX3_VSS: 104.1
   response: 660F10562D1070411
